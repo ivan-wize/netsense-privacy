@@ -1,35 +1,23 @@
-# NetSense Support
+## Privacy Policy
 
-Questions, problems or ideas? Email ivan.wize@gmail.com with your iPhone or iPad model and iOS version.
+Effective December 8, 2026. This policy covers NetSense 2.0 for iPhone and iPad, made by Ivan Wize.
 
-## Frequently asked questions
+NetSense doesn't collect your data. There are no accounts, no ads, no analytics and no tracking.
 
-**How does a check work?**
-Tap Check. In about 15 seconds NetSense measures delay, dropped data and speed, then rates video calls, gaming, streaming, smart devices and uploads as Great, Good, Fair or Poor.
+**On your device.** Your checks, places, spots, notes and photos are stored on your device. Photos you add to a spot are made smaller, and their location and other details are removed.
 
-**Is it my Wi-Fi or my internet provider?**
-Open the full result and look at the Path. It shows the link from your device to your router (Wi-Fi) and from your router to the internet (provider), and which one is weaker.
+**iCloud.** If you use iCloud, your places and checks sync to your other devices through your own private iCloud. That data is in your iCloud account, under Apple's privacy policy, and NetSense's developer can't see it. To stop syncing, turn off iCloud for NetSense in Settings.
 
-**Why does NetSense ask for my location?**
-iOS shares the Wi-Fi network's name only with apps that have location access. NetSense uses it to label your checks. Your location never leaves your device, and NetSense works without it.
+**What a check sends.** To measure your connection, checks, and the quick look NetSense takes when you open it, send ordinary network requests to Apple's connectivity check and to Cloudflare's speed test and STUN servers. Like any website you visit, those services see your device's IP address. NetSense sends nothing else about you, and Cloudflare's own privacy policy covers what it keeps.
 
-**Why does it ask for Local Network access?**
-To time the hop to your router, which tells a Wi-Fi problem from an internet one. NetSense talks only to your router.
+**Your router.** With Local Network permission, NetSense times the hop to your router. It talks only to your router and doesn't look for other devices.
 
-**Does NetSense use cellular data?**
-Only when you check cellular, and it always asks first. A cellular check uses up to 15 MB.
+**Location.** With location permission, iOS lets NetSense read your Wi-Fi network's name. NetSense uses it to label your checks and notice when you switch access points. Your location never leaves your device, and the network's name never shows on the Lock Screen, in the Live Activity or in Siri.
 
-**How do spots and Compare work?**
-Save a check to a spot, like the desk or the porch, then compare up to four spots to find the best place for a camera, TV or console.
+**Deleting your data.** Deleting a place or spot in NetSense removes it from all your devices. Deleting the app removes its data from your device, and you can remove its iCloud data in your iCloud storage settings.
 
-**Do my checks sync?**
-Yes, through your own private iCloud. To stop syncing, turn off iCloud for NetSense in Settings.
+**Children.** NetSense doesn't collect data from anyone, children included.
 
-**Where is my history from NetSense 1.x?**
-In Places, under Earlier checks.
+**Changes.** If this policy changes, the new version will be posted here with its date.
 
-**Can I use Siri, widgets or Control Center?**
-Yes. Say "Check my Wi-Fi with NetSense", or add the NetSense widget or the Control Center control.
-
-## Privacy
-NetSense doesn't collect your data. Privacy policy: https://ivan-wize.github.io/netsense-privacy/
+**Contact.** ivan.wize@gmail.com
